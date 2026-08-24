@@ -1,13 +1,99 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<!-- Add CSS at the head of HTML file -->
-    <link rel="stylesheet" href="./css/main.css">
+    <meta charset="UTF-8">
+    <title>Femur Head Virtual Lab</title>
+    <link rel="stylesheet" href="/experiment/simulation/css/fumer_head.css">
 </head>
 <body>
-		<!-- Your code goes here-->
 
-	<!-- Add JS at the bottom of HTML file --> 
-        <script src="./js/main.js"></script>
+<div id="sidebar">
+    <h3>Femur Head Lab</h3>
+
+    <button class="nav-btn" onclick="setMode('max_length',event)">Maximum Length</button>
+    <button class="nav-btn" onclick="setMode('head_trans',event)">Transverse Diameter</button>
+    <button class="nav-btn" onclick="setMode('head_vert',event)">Vertical Diameter</button>
+    <button class="nav-btn" onclick="setMode('angle_neck',event)">Inclination Angle</button>
+    <button class="nav-btn" onclick="setMode('head_indices',event)">Head Indices</button>   
+
+</div>
+
+<!-- ================= WORKSPACE ================= -->
+<div id="workspace">
+
+    <!-- FEMUR IMAGE -->
+    <img id="bone" src="images/femur_head.png" alt="Femur Bone">
+
+    <!-- Osteometric Board -->
+    <div id="tool-board">
+        <div id="fixed-wall" class="board-wall"></div>
+        <div id="movable-wall" class="board-wall">Drag</div>
+    </div>
+
+    <!-- Sliding Calipers -->
+    <div id="tool-caliper">
+        <div class="caliper-jaw" id="caliper-jaw-1"></div>
+        <div class="caliper-jaw" id="caliper-jaw-2"></div>
+        <div id="caliper-bar"></div>
+    </div>
+
+    <!-- Goniometer -->
+    <div id="tool-goniometer">
+        <div id="goniometer">
+            <div class="gonio-arc"></div>
+            <div class="gonio-center" id="gonio-center"></div>
+            <div class="gonio-arm" id="gonio-arm-1"></div>
+            <div class="gonio-arm" id="gonio-arm-2"></div>
+        </div>
+    </div>
+
+</div>
+
+    <!-- Indices -->
+
+
+        <div id="tool-indices" style="display:none; padding:20px;">
+
+        <h3>Enter Measured Values to Calculate Femur Head Indices</h3>
+
+        <label>Head Breadth Index</label>
+        <input type="number" id="ans_head_breadth" step="0.01"><br><br>
+
+        <label>Head Height Index</label>
+        <input type="number" id="ans_head_height" step="0.01"><br><br>
+
+        <label>Head Size Index</label>
+        <input type="number" id="ans_head_size" step="0.01"><br><br>
+
+        <label>Head Shape Index</label>
+        <input type="number" id="ans_head_shape" step="0.01"><br><br>
+
+        <button onclick="checkFemurHeadIndices()">Check Result</button>
+
+        <div id="headIndexFeedback" style="margin-top:20px;"></div>
+
+</div>
+
+
+    <!-- ================= CONTROLS ================= -->
+<div id="controls">
+    <div id="instruction"></div>
+
+    <div class="display-box">
+        <span id="readout">0</span> 
+        <span id="unit">cm</span>
+    </div>
+
+    <button class="btn-check" onclick="checkMeasurement()">
+        Check Result
+    </button>
+
+    <div id="feedback"></div>
+</div>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script src="js/fumer_head.js"></script>
+
 </body>
 </html>
+
