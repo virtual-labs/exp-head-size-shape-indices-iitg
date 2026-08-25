@@ -1,0 +1,107 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "The fovea capitis is located on the:",
+      "answers": {
+        "a": "Greater trochanter",
+        "b": "Lesser trochanter",
+        "c": "Head of femur",
+        "d": "Neck of femur"
+      },
+      "explanations": {
+        "a": "The greater trochanter is a large bony projection located on the proximal femur, but it does not contain the fovea capitis.",
+        "b": "The lesser trochanter is located below the neck of the femur and does not contain the fovea capitis.",
+        "c": "The fovea capitis is a small non-articular depression located on the head of the femur.",
+        "d": "The neck connects the femoral head to the shaft but does not contain the fovea capitis."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Retinacular arteries supplying the femoral head mainly arise from branches of the:",
+      "answers": {
+        "a": "Medial circumflex femoral artery",
+        "b": "Superior gluteal artery",
+        "c": "Inferior epigastric artery",
+        "d": "Popliteal artery"
+      },
+      "explanations": {
+        "a": "The retinacular arteries supplying most of the femoral head arise mainly from the medial circumflex femoral artery, particularly its deep branch.",
+        "b": "The superior gluteal artery does not provide the main retinacular blood supply to the femoral head.",
+        "c": "The inferior epigastric artery is not a principal source of blood supply to the femoral head.",
+        "d": "The popliteal artery supplies structures around the knee and is not the main source of retinacular arteries."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The artery in the ligament of the head of femur is derived mainly from the:",
+      "answers": {
+        "a": "Obturator artery",
+        "b": "Femoral artery",
+        "c": "Superior gluteal artery",
+        "d": "Inferior gluteal artery"
+      },
+      "explanations": {
+        "a": "The artery accompanying the ligament of the head of the femur is mainly derived from the acetabular branch of the obturator artery.",
+        "b": "The femoral artery is not the principal source of the artery within the ligament of the femoral head.",
+        "c": "The superior gluteal artery does not mainly give rise to the artery within the ligament of the femoral head.",
+        "d": "The inferior gluteal artery is not the main source of this artery."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The artery of the ligament of the head of femur is particularly important for blood supply to the femoral head in:",
+      "answers": {
+        "a": "Adults",
+        "b": "Elderly people only",
+        "c": "Children",
+        "d": "Newborns only"
+      },
+      "explanations": {
+        "a": "In adults, the main blood supply to the femoral head is predominantly provided by retinacular branches, especially from the medial circumflex femoral artery.",
+        "b": "The artery of the ligament is not specifically the principal blood supply in elderly people.",
+        "c": "The artery in the ligament of the femoral head is particularly important in children because it contributes significantly to the blood supply of the developing femoral head.",
+        "d": "Although it contributes during early development, its importance is not restricted to newborns only."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Interruption of the blood supply to the femoral head may result in:",
+      "answers": {
+        "a": "Osteomyelitis of tibia",
+        "b": "Avascular necrosis",
+        "c": "Osteoporosis of the patella",
+        "d": "Dislocation of the knee"
+      },
+      "explanations": {
+        "a": "Osteomyelitis of the tibia is an infection of the tibial bone and is unrelated to interruption of femoral head blood supply.",
+        "b": "Interruption of the blood supply to the femoral head can cause avascular necrosis, resulting in death of bone tissue.",
+        "c": "Interruption of femoral head blood supply does not cause osteoporosis specifically in the patella.",
+        "d": "Interruption of blood supply does not directly cause dislocation of the knee."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The head of the femur is connected to the shaft by the:",
+      "answers": {
+        "a": "Greater trochanter",
+        "b": "Lesser trochanter",
+        "c": "Neck of femur",
+        "d": "Intertrochanteric line"
+      },
+      "explanations": {
+        "a": "The greater trochanter is a prominent bony projection and is not the structure connecting the head to the shaft.",
+        "b": "The lesser trochanter is a projection on the proximal femur and does not connect the head directly to the shaft.",
+        "c": "The neck of the femur connects the head to the shaft and supports the femoral head.",
+        "d": "The intertrochanteric line is a bony ridge between the greater and lesser trochanters and is not the connecting structure."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    }
+  ]
+}
