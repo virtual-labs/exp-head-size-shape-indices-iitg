@@ -2,37 +2,105 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "The head of the femur articulates with the:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "Acetabulum",
+        "b": "Obturator foramen",
+        "c": "Iliac fossa",
+        "d": "Greater sciatic notch"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "The head of the femur articulates with the acetabulum of the hip bone to form the hip joint.",
+        "b": "The obturator foramen is an opening in the hip bone and does not articulate with the femoral head.",
+        "c": "The iliac fossa is a depression on the inner surface of the ilium and does not articulate with the femur.",
+        "d": "The greater sciatic notch is a feature of the hip bone and does not articulate with the femoral head."
       },
       "correctAnswer": "a",
       "difficulty": "beginner"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "The head of the femur is directed:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "Laterally, downward and backward",
+        "b": "Medially, upward and slightly forward",
+        "c": "Medially, downward and backward",
+        "d": "Laterally, upward and forward"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "The head of the femur is not directed laterally or downward.",
+        "b": "The femoral head is directed medially, upward and slightly forward toward the acetabulum.",
+        "c": "The femoral head is not directed downward and backward.",
+        "d": "The femoral head is directed medially rather than laterally."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The head of the femur is approximately:",
+      "answers": {
+        "a": "One-third of a sphere",
+        "b": "Half of a sphere",
+        "c": "Two-thirds of a sphere",
+        "d": "A complete sphere"
+      },
+      "explanations": {
+        "a": "The femoral head is larger than one-third of a sphere.",
+        "b": "The femoral head is more than half of a sphere in shape.",
+        "c": "The head of the femur is approximately two-thirds of a sphere and forms the convex articular surface of the hip joint.",
+        "d": "The femoral head is not a complete sphere."
       },
       "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The non-articular depression on the head of the femur is called the:",
+      "answers": {
+        "a": "Intertrochanteric fossa",
+        "b": "Fovea capitis",
+        "c": "Trochanteric fossa",
+        "d": "Acetabular notch"
+      },
+      "explanations": {
+        "a": "The intertrochanteric fossa is not the depression located on the femoral head.",
+        "b": "The fovea capitis is a small non-articular depression located on the head of the femur.",
+        "c": "The trochanteric fossa is located on the medial surface of the greater trochanter.",
+        "d": "The acetabular notch is located on the acetabulum of the hip bone."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The fovea capitis gives attachment to the:",
+      "answers": {
+        "a": "Iliofemoral ligament",
+        "b": "Pubofemoral ligament",
+        "c": "Ligament of head of femur",
+        "d": "Ischiofemoral ligament"
+      },
+      "explanations": {
+        "a": "The iliofemoral ligament is an extracapsular ligament of the hip joint and does not attach to the fovea capitis.",
+        "b": "The pubofemoral ligament does not attach to the fovea capitis.",
+        "c": "The ligament of the head of the femur attaches to the fovea capitis on the femoral head.",
+        "d": "The ischiofemoral ligament does not attach to the fovea capitis."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The ligament of the head of the femur is also known as the:",
+      "answers": {
+        "a": "Ligamentum teres femoris",
+        "b": "Iliofemoral ligament",
+        "c": "Transverse acetabular ligament",
+        "d": "Ischiofemoral ligament"
+      },
+      "explanations": {
+        "a": "The ligament of the head of the femur is also called the ligamentum teres femoris.",
+        "b": "The iliofemoral ligament is a separate ligament that strengthens the anterior aspect of the hip joint.",
+        "c": "The transverse acetabular ligament bridges the acetabular notch and is different from the ligament of the femoral head.",
+        "d": "The ischiofemoral ligament is a separate ligament located on the posterior aspect of the hip joint."
+      },
+      "correctAnswer": "a",
       "difficulty": "beginner"
     }
   ]
